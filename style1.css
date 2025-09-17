@@ -1,0 +1,63 @@
+/* style1.css */
+body {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  text-align: center;
+  padding: 20px;
+  font-size: 2.5rem;
+  color: #ff6600;
+}
+
+img {
+  display: block;
+  margin: 20px auto;
+  max-width: 60%; /* Imagen más pequeña */
+  border-radius: 8px;
+}
+
+.container {
+  padding: 20px;
+}
+
+.post {
+  background-color: #2c2c2c;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+/* 🔽 NUEVO: estilos para los párrafos */
+.post p {
+  color: #ffffff;           /* Texto blanco */
+  text-align: justify;      /* Texto justificado */
+  line-height: 1.6;         /* Espaciado entre líneas */
+  font-size: 1.1rem;        /* Tamaño legible */
+  margin-bottom: 20px;      /* Espacio debajo de cada párrafo */
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  padding: 0;
+}
+
+.navbar li {
+  margin: 0 15px;
+}
+
+.navbar a {
+  color: #ff6600;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
